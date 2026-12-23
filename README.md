@@ -1,57 +1,46 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Bricolage+Grotesque&weight=800&size=30&duration=3000&pause=1200&color=F2B705&vCenter=true&width=700&height=52&lines=Hi%2C+I%27m+Casper.;I+build+Tikkie+Business.;I+taught+computer+science+to+500+students.">
-  <img alt="Hi, I'm Casper. I build Tikkie Business. I taught computer science to 500 students." src="https://readme-typing-svg.demolab.com?font=Bricolage+Grotesque&weight=800&size=30&duration=3000&pause=1200&color=1F1D52&vCenter=true&width=700&height=52&lines=Hi%2C+I%27m+Casper.;I+build+Tikkie+Business.;I+taught+computer+science+to+500+students.">
-</picture>
+# Casper Hildebrand
 
-I build **Tikkie Business** at ABN AMRO, and before that I taught computer science to 500 secondary-school students. I still like explaining things as much as building them, so next to my job I make free lessons for Dutch schools, write about coding with AI agents, and build things I'm curious about, like a fractal playground and a chord finder for any guitar.
+Software engineer at **Tikkie Business** (ABN AMRO). I build in TypeScript, React, Java and AWS, and I train my colleagues in working with AI. I have two master's degrees from TU Delft, and I taught computer science to 500 students.
 
 [![cashil.dev](https://img.shields.io/badge/cashil.dev-F2B705?style=for-the-badge)](https://cashil.dev)
 [![Blog](https://img.shields.io/badge/blog-1F1D52?style=for-the-badge&logo=rss&logoColor=F2B705)](https://blog.cashil.dev)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-1F1D52?style=for-the-badge)](https://www.linkedin.com/in/casper-hildebrand/)
 [![Email](https://img.shields.io/badge/hello@cashil.dev-1F1D52?style=for-the-badge)](mailto:hello@cashil.dev)
 
-## The story so far
+## [Doubletake](https://github.com/CasHil/doubletake)
 
-```console
-$ git log --reverse --oneline casper
-0b48bf2 init: born in Amsterdam
-b7337fb feat(music): swap the drums for a bass guitar
-64903f3 feat: start Computer Science at TU Delft
-ef38bac feat(teaching): first class, 100 students in Katwijk
-26d5760 feat: exchange semester at KTH, Stockholm
-3901801 fix: teach a school with no CS teacher, the day after graduating
-819127c feat: join Tikkie Business
-7182ecd feat(security): win the Tikkie capture-the-flag hackathon
-0c689c0 (HEAD -> main) feat: start blogging about agentic engineering
-```
+A GitHub Action that films your web app before and after a pull request. You see what a change does before you merge it.
 
-## Things I've made
+| Before | After |
+| --- | --- |
+| ![A tea shop's list without a search field](https://raw.githubusercontent.com/CasHil/doubletake/e550e4ac9e8b621e83db285501b0b940bd1749fb/docs/images/search-before.gif) | ![The same list with a search field: typing green leaves only the two green teas](https://raw.githubusercontent.com/CasHil/doubletake/e550e4ac9e8b621e83db285501b0b940bd1749fb/docs/images/search-after.gif) |
 
-- **[Fractal Drawer](https://fractals.cashil.dev)**: five famous fractals to build, zoom into and play with
-- **[Guitar chords](https://chords.cashil.dev)**: every way to play a chord, on any guitar in any tuning
-- **[Computer science lessons](https://informatica.cashil.dev)**: 254 free lessons in Dutch for secondary schools
-- **[Blog](https://blog.cashil.dev)**: what I learn about building software with AI agents, with every source
-- **[olaf-rs](https://github.com/CasHil/olaf-rs)**: an audio fingerprinting tool rewritten from C to Rust, with byte-for-byte the same output
-- **[tARget](https://github.com/CasHil/tARget)**: an augmented reality game from KTH where you shoot missiles at targets in your own room
-- **[Binary escape room](https://cashil.github.io/digitale_escaperoom_binaire_getallen)**: a Dutch escape room where my students practised binary numbers
-- **[Slidev brand](https://github.com/CasHil/slidev-brand)**: my slide design, built so coding agents can make slides with it too
-- **[cashil.dev](https://github.com/CasHil/cashil.dev)**: my portfolio and CV, in English and Dutch
+You write the steps in the pull request, and it passes only when they fail before the change and work after it. Written in TypeScript, open source.
 
-## How I work
+## [olaf-rs](https://github.com/CasHil/olaf-rs)
 
-I use AI coding agents every day. They write code fast, so tests, types and linters do most of the checking, and my reviews can focus on whether the agent built the right thing.
+A Rust port of [Olaf](https://github.com/JorenSix/Olaf), Joren Six's program that recognises music. I directed an AI agent that wrote the code: I set the scope and decided what to merge.
 
-![TypeScript](https://img.shields.io/badge/TypeScript-1F1D52?style=flat-square&logo=typescript&logoColor=F2B705)
-![React](https://img.shields.io/badge/React-1F1D52?style=flat-square&logo=react&logoColor=F2B705)
-![AWS](https://img.shields.io/badge/AWS-1F1D52?style=flat-square)
-![Java](https://img.shields.io/badge/Java-1F1D52?style=flat-square&logo=openjdk&logoColor=F2B705)
-![Python](https://img.shields.io/badge/Python-1F1D52?style=flat-square&logo=python&logoColor=F2B705)
-![Vite](https://img.shields.io/badge/Vite-1F1D52?style=flat-square&logo=vite&logoColor=F2B705)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-1F1D52?style=flat-square&logo=tailwindcss&logoColor=F2B705)
-![Vitest](https://img.shields.io/badge/Vitest-1F1D52?style=flat-square&logo=vitest&logoColor=F2B705)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-1F1D52?style=flat-square&logo=githubactions&logoColor=F2B705)
+The output is the same as the original's, byte for byte, and the engine takes [36 to 44% less time](https://github.com/CasHil/olaf-rs#benchmark) on one core. [Try it in your browser](https://olaf.cashil.dev) or [read how it went](https://blog.cashil.dev/posts/olaf-in-rust/).
 
-## Say hi
+## [Computer science lessons](https://informatica.cashil.dev)
 
-I'm happy where I am and not looking for a new job, but I'm always open to a good conversation. The fastest way to reach me is [hello@cashil.dev](mailto:hello@cashil.dev), and the rest of my story, with the CV, is on [cashil.dev](https://cashil.dev).
+254 free lessons in Dutch for secondary schools, each with slides, a lesson plan and a worksheet. I'm a qualified computer science teacher.
 
+## More projects
+
+- [Fractal Drawer](https://fractals.cashil.dev): build five famous fractals and zoom into them
+- [Guitar chords](https://chords.cashil.dev): every way to play a chord, on any guitar in any tuning
+- [tARget](https://github.com/CasHil/tARget): an augmented reality shooting game for your own room
+- [Slidev brand](https://github.com/CasHil/slidev-brand): my slide design, ready for coding agents to use
+- [cashil.dev](https://github.com/CasHil/cashil.dev): the code of my portfolio, in English and Dutch
+
+## Background
+
+- **2026 to now:** software engineer at Tikkie Business (ABN AMRO)
+- **2025:** computer science teacher at CSG De Lage Waard
+- **2023 to 2025:** co-founder of Bitsized, a coding platform for schools
+- **2019 to 2022:** part-time developer at Bexter and Netcompany, during my studies
+- **TU Delft:** master's degrees in computer science and in teaching it
+
+Always open to a good conversation: [hello@cashil.dev](mailto:hello@cashil.dev).
