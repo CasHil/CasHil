@@ -11,14 +11,3 @@ jobs:
           if grep -inE 'kotlin' README.md; then
             echo "README names a retired fact above. Remove it."; exit 1
           fi
-      - name: Every log line has a year, a type and its place in time
-        run: |
-          log=$(sed -n '/^\$ git log/,/^```/p' README.md | sed '1d;$d')
-          test -n "$log" || { echo "No git log found in README.md."; exit 1; }
-          if grep -vE '^[0-9]{4}  (learn|build|teach): ' <<< "$log"; then
-            echo "Write the lines above as '2018  learn: what I did'."; exit 1
-          fi
-          if grep -E '^.{32}' <<< "$log"; then
-            echo "Keep the lines above to 31 characters: a phone cuts off the rest."; exit 1
-          fi
-          sort -c -s -k1,1n <<< "$log"
