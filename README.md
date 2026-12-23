@@ -12,10 +12,10 @@ I'm a software engineer in Amsterdam, and I keep going back and forth between bu
 ```console
 $ git log --reverse
 2018  learn: CS at TU Delft
-2019  build: first developer job
+2019  build: first dev job
 2020  teach: 100 students
 2021  learn: master's in CS
-2023  build: startup for schools
+2023  build: coding for schools
 2024  learn: teaching master's
 2024  teach: 150 students
 2025  teach: 250 students
@@ -23,7 +23,7 @@ $ git log --reverse
 2026  build: my tool Doubletake
 ```
 
-Those last 250 students had gone months without a computer science teacher, so I started the day after I graduated. I left once they had finished the year, because I missed building software. By then AI agents had started writing a lot of the code, and that's what my newest projects are about.
+The 250 students in 2025 had gone months without a computer science teacher, so I started the day after I graduated. I left once they had finished the year, because I missed building software. By then AI agents had started writing a lot of the code, and that's what my newest projects are about.
 
 ## Building with AI agents
 
