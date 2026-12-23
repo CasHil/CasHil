@@ -1,9 +1,6 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Bricolage+Grotesque&weight=800&size=30&duration=3000&pause=1200&color=F2B705&vCenter=true&width=700&height=52&lines=Hi%2C+I%27m+Casper.;I+build+Tikkie+Business.;I+taught+computer+science+to+500+students.">
-  <img alt="Hi, I'm Casper. I build Tikkie Business. I taught computer science to 500 students." src="https://readme-typing-svg.demolab.com?font=Bricolage+Grotesque&weight=800&size=30&duration=3000&pause=1200&color=1F1D52&vCenter=true&width=700&height=52&lines=Hi%2C+I%27m+Casper.;I+build+Tikkie+Business.;I+taught+computer+science+to+500+students.">
-</picture>
+# Hi, I'm Casper
 
-I'm a software engineer in Amsterdam, and I keep going back and forth between building software and teaching it. These days I do both: I build **Tikkie Business** at ABN AMRO in TypeScript, React, Java and AWS, and I train my colleagues in working with AI.
+I'm a software engineer in Amsterdam, and I keep going back and forth between building software and teaching it. I taught computer science to **500 students**, and now I build **Tikkie Business** at ABN AMRO in TypeScript, React, Java and AWS, where I also train my colleagues in working with AI.
 
 [![cashil.dev](https://img.shields.io/badge/cashil.dev-F2B705?style=for-the-badge)](https://cashil.dev)
 [![Blog](https://img.shields.io/badge/blog-1F1D52?style=for-the-badge&logo=rss&logoColor=F2B705)](https://blog.cashil.dev)
