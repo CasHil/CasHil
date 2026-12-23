@@ -31,7 +31,6 @@ The output is the same as the original's, byte for byte, and the engine takes [3
 
 - [Fractal Drawer](https://fractals.cashil.dev): build five famous fractals and zoom into them
 - [Guitar chords](https://chords.cashil.dev): every way to play a chord, on any guitar in any tuning
-- [Binary escape room](https://cashil.github.io/digitale_escaperoom_binaire_getallen): a puzzle my students used to practise binary numbers
 - [tARget](https://github.com/CasHil/tARget): an augmented reality shooting game for your own room
 - [Slidev brand](https://github.com/CasHil/slidev-brand): my slide design, ready for coding agents to use
 - [cashil.dev](https://github.com/CasHil/cashil.dev): the code of my portfolio, in English and Dutch
