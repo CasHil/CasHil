@@ -10,20 +10,20 @@ I'm a software engineer in Amsterdam, and I keep going back and forth between bu
 ## The story so far
 
 ```console
-$ git log --reverse --date=format:%Y
-2018  learn: computer science, TU Delft
-2019  build: my first job as a developer
-2020  teach: my first 100 students
-2021  learn: a computer science master's
-2023  build: a coding site for schools
-2024  learn: a teaching master's
-2024  teach: 150 more as part of it
-2025  teach: 250 who had no CS teacher
-2026  build: Tikkie Business, ABN AMRO
-2026  build: Doubletake, open source
+$ git log --reverse
+2018  learn: CS at TU Delft
+2019  build: first developer job
+2020  teach: 100 students
+2021  learn: master's in CS
+2023  build: startup for schools
+2024  learn: teaching master's
+2024  teach: 150 students
+2025  teach: 250 students
+2026  build: Tikkie Business
+2026  build: my tool Doubletake
 ```
 
-I left the classroom because I missed building software. By then AI agents had started writing a lot of the code, and that's what my newest projects are about.
+Those last 250 students had gone months without a computer science teacher, so I started the day after I graduated. I left once they had finished the year, because I missed building software. By then AI agents had started writing a lot of the code, and that's what my newest projects are about.
 
 ## Building with AI agents
 

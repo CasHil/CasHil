@@ -18,4 +18,7 @@ jobs:
           if grep -vE '^[0-9]{4}  (learn|build|teach): ' <<< "$log"; then
             echo "Write the lines above as '2018  learn: what I did'."; exit 1
           fi
+          if grep -E '^.{33}' <<< "$log"; then
+            echo "Keep the lines above to 32 characters: a phone cuts off the rest."; exit 1
+          fi
           sort -c -s -k1,1n <<< "$log"
