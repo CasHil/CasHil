@@ -15,7 +15,7 @@ A GitHub Action that films your web app before and after a pull request. You see
 | --- | --- |
 | ![A tea shop's list without a search field](https://raw.githubusercontent.com/CasHil/doubletake/e550e4ac9e8b621e83db285501b0b940bd1749fb/docs/images/search-before.gif) | ![The same list with a search field: typing green leaves only the two green teas](https://raw.githubusercontent.com/CasHil/doubletake/e550e4ac9e8b621e83db285501b0b940bd1749fb/docs/images/search-after.gif) |
 
-It passes only when the steps fail before the change and work after it. Written in TypeScript, open source.
+You write the steps in the pull request, and it passes only when they fail before the change and work after it. Written in TypeScript, open source.
 
 ## [olaf-rs](https://github.com/CasHil/olaf-rs)
 
@@ -25,7 +25,7 @@ The output is the same as the original's, byte for byte, and the engine takes [3
 
 ## [Computer science lessons](https://informatica.cashil.dev)
 
-254 free lessons in Dutch for secondary schools, each with slides, a lesson plan and a worksheet. I'm a qualified teacher myself.
+254 free lessons in Dutch for secondary schools, each with slides, a lesson plan and a worksheet. I'm a qualified computer science teacher.
 
 ## More projects
 
