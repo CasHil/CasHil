@@ -13,9 +13,11 @@ A GitHub Action that films your web app before and after a pull request. You see
 
 | Before | After |
 | --- | --- |
-| ![A tea shop's list without a search field](https://raw.githubusercontent.com/CasHil/doubletake/e550e4ac9e8b621e83db285501b0b940bd1749fb/docs/images/search-before.gif) | ![The same list with a search field: typing green leaves only the two green teas](https://raw.githubusercontent.com/CasHil/doubletake/e550e4ac9e8b621e83db285501b0b940bd1749fb/docs/images/search-after.gif) |
+| ![A tea shop's list without a search field](https://raw.githubusercontent.com/CasHil/doubletake/6eee87a45d2cadea5042ec0faaf590c7985145ed/docs/images/search-before.webp) | ![The same list with a search field: typing green leaves only the two green teas](https://raw.githubusercontent.com/CasHil/doubletake/6eee87a45d2cadea5042ec0faaf590c7985145ed/docs/images/search-after.webp) |
 
-You write the steps in the pull request, and it passes only when they fail before the change and work after it. Written in TypeScript, open source.
+You write the steps in the pull request, and it passes only when they fail before the change and work after it. One command turns a check you want to keep into a [Playwright test](https://github.com/CasHil/doubletake/blob/main/docs/pages/keep.md). With the [review app](https://github.com/CasHil/doubletake/blob/main/docs/pages/review.md) you can merge from your phone, or send a pull request back with a reason.
+
+Written in TypeScript, open source. The blog post shows it on [a tea shop where the test passed and nobody could pay](https://blog.cashil.dev/posts/doubletake/).
 
 ## [olaf-rs](https://github.com/CasHil/olaf-rs)
 
@@ -26,6 +28,13 @@ The output is the same as the original's, byte for byte, and the engine takes [3
 ## [Computer science lessons](https://informatica.cashil.dev)
 
 254 free lessons in Dutch for secondary schools, each with slides, a lesson plan and a worksheet. I'm a qualified computer science teacher.
+
+## [Blog](https://blog.cashil.dev)
+
+I write about building software with AI agents. Two posts to start with:
+
+- [Which code do you still need to read?](https://blog.cashil.dev/posts/which-code-to-read/)
+- [The brakes were the accelerator](https://blog.cashil.dev/posts/brakes-were-the-accelerator/): three mistakes agents keep making, and the checks that find them
 
 ## More projects
 
