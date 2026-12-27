@@ -13,9 +13,9 @@ A GitHub Action that films your web app before and after a pull request. You see
 
 | Before | After |
 | --- | --- |
-| ![A tea shop's list without a search field](https://raw.githubusercontent.com/CasHil/doubletake/6eee87a45d2cadea5042ec0faaf590c7985145ed/docs/images/search-before.webp) | ![The same list with a search field: typing green leaves only the two green teas](https://raw.githubusercontent.com/CasHil/doubletake/6eee87a45d2cadea5042ec0faaf590c7985145ed/docs/images/search-after.webp) |
+| ![A tea shop's list without a search field](https://raw.githubusercontent.com/CasHil/doubletake/v0.3.0/docs/images/search-before.webp) | ![The same list with a search field: typing green leaves only the two green teas](https://raw.githubusercontent.com/CasHil/doubletake/v0.3.0/docs/images/search-after.webp) |
 
-You write the steps in the pull request, and it passes only when they fail before the change and work after it. One command turns a check you want to keep into a [Playwright test](https://github.com/CasHil/doubletake/blob/main/docs/pages/keep.md). With the [review app](https://github.com/CasHil/doubletake/blob/main/docs/pages/review.md) you can merge from your phone, or send a pull request back with a reason.
+You write the steps in the pull request, and it passes only when they fail before the change and work after it. One command turns a check you want to keep into a [Playwright test](https://github.com/CasHil/doubletake/blob/v0.3.0/docs/pages/keep.md). With the [review app](https://github.com/CasHil/doubletake/blob/v0.3.0/docs/pages/review.md) you can merge from your phone, or send a pull request back with a reason.
 
 Written in TypeScript, open source. The blog post shows it on [a tea shop where the test passed and nobody could pay](https://blog.cashil.dev/posts/doubletake/).
 
@@ -27,7 +27,7 @@ The output is the same as the original's, byte for byte, and the engine takes [3
 
 ## [Computer science lessons](https://informatica.cashil.dev)
 
-254 free lessons in Dutch for secondary schools, each with slides, a lesson plan and a worksheet. I'm a qualified computer science teacher.
+254 free lessons in Dutch for secondary schools, each with slides, a lesson plan and a worksheet. Teachers can also [make a practice test](https://informatica.cashil.dev/toetsen/maken/). I'm a qualified computer science teacher.
 
 ## [Blog](https://blog.cashil.dev)
 
@@ -38,6 +38,7 @@ I write about building software with AI agents. Two posts to start with:
 
 ## More projects
 
+- [Olaf in Blood](https://github.com/cashil-dev/olaf-blood): the core of Olaf in Blood, a new programming language, with the same results as olaf-rs
 - [Fractal Drawer](https://fractals.cashil.dev): build five famous fractals and zoom into them
 - [Guitar chords](https://chords.cashil.dev): every way to play a chord, on any guitar in any tuning
 - [tARget](https://github.com/CasHil/tARget): an augmented reality shooting game for your own room

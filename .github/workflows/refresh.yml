@@ -1,0 +1,54 @@
+name: Follow the newest releases
+
+on:
+  schedule:
+    - cron: '17 */6 * * *'
+  workflow_dispatch:
+  pull_request:
+    paths: ['.github/**']
+
+permissions:
+  contents: read
+
+concurrency:
+  group: refresh-${{ github.ref }}
+
+jobs:
+  test:
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 26
+      - run: node --test .github/refresh/refresh.test.ts
+      - run: node .github/refresh/refresh.ts
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+      - run: git diff
+
+  refresh:
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 26
+      - run: node .github/refresh/refresh.ts
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+      - name: Save what changed
+        run: |
+          git diff --quiet README.md && exit 0
+          git config user.name "Casper Hildebrand"
+          git config user.email 42659828+CasHil@users.noreply.github.com
+          git commit --quiet --message "Follow the newest releases" README.md
+          git push --quiet
