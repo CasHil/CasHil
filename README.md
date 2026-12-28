@@ -13,9 +13,9 @@ A GitHub Action that films your web app before and after a pull request. You see
 
 | Before | After |
 | --- | --- |
-| ![A tea shop's list without a search field](https://raw.githubusercontent.com/CasHil/doubletake/v0.3.0/docs/images/search-before.webp) | ![The same list with a search field: typing green leaves only the two green teas](https://raw.githubusercontent.com/CasHil/doubletake/v0.3.0/docs/images/search-after.webp) |
+| ![A tea shop's list without a search field](https://raw.githubusercontent.com/CasHil/doubletake/v0.4.0/docs/images/search-before.webp) | ![The same list with a search field: typing green leaves only the two green teas](https://raw.githubusercontent.com/CasHil/doubletake/v0.4.0/docs/images/search-after.webp) |
 
-You write the steps in the pull request, and it passes only when they fail before the change and work after it. One command turns a check you want to keep into a [Playwright test](https://github.com/CasHil/doubletake/blob/v0.3.0/docs/pages/keep.md). With the [review app](https://github.com/CasHil/doubletake/blob/v0.3.0/docs/pages/review.md) you can merge from your phone, or send a pull request back with a reason.
+You write the steps in the pull request, and it passes only when they fail before the change and work after it. One command turns a check you want to keep into a [Playwright test](https://github.com/CasHil/doubletake/blob/v0.4.0/docs/pages/keep.md). With the [review app](https://github.com/CasHil/doubletake/blob/v0.4.0/docs/pages/review.md) you can merge from your phone, or send a pull request back with a reason.
 
 Written in TypeScript, open source. The blog post shows it on [a tea shop where the test passed and nobody could pay](https://blog.cashil.dev/posts/doubletake/).
 
