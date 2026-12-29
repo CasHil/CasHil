@@ -11,9 +11,10 @@ Software engineer at **Tikkie Business** (ABN AMRO). I build in TypeScript, Reac
 
 A GitHub Action that films your web app before and after a pull request. You see what a change does before you merge it.
 
-| Before | After |
-| --- | --- |
-| ![A tea shop's list without a search field](https://raw.githubusercontent.com/CasHil/doubletake/v0.4.0/docs/images/search-before.webp) | ![The same list with a search field: typing green leaves only the two green teas](https://raw.githubusercontent.com/CasHil/doubletake/v0.4.0/docs/images/search-after.webp) |
+<table>
+<tr><th width="50%">Before</th><th width="50%">After</th></tr>
+<tr><td colspan="2"><img src="https://raw.githubusercontent.com/CasHil/doubletake/main/docs/images/split.webp" width="880" alt="Before: A bill of €80, with no way to split it. After: Someone types 4 and clicks Split the bill, and the page says €20 each."></td></tr>
+</table>
 
 You write the steps in the pull request, and it passes only when they fail before the change and work after it. One command turns a check you want to keep into a [Playwright test](https://github.com/CasHil/doubletake/blob/v0.4.0/docs/pages/keep.md). With the [review app](https://github.com/CasHil/doubletake/blob/v0.4.0/docs/pages/review.md) you can merge from your phone, or send a pull request back with a reason.
 

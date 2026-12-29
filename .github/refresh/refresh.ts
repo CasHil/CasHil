@@ -1,6 +1,8 @@
 import { readFileSync, writeFileSync } from 'node:fs';
 
-const DOUBLETAKE_LINK = /(raw\.githubusercontent\.com\/CasHil\/doubletake\/|github\.com\/CasHil\/doubletake\/blob\/)[^/]+(\/[^)\s"]+)/g;
+const DOC = /(github\.com\/CasHil\/doubletake\/blob\/)[^/]+(\/[^)\s"]+)/g;
+const PICTURE = /(raw\.githubusercontent\.com\/CasHil\/doubletake\/)[^/]+(\/[^)\s"]+)/g;
+const LINKED = /CasHil\/doubletake\/(?:blob\/)?([^/)\s"]+)\/([^)\s"]+)/g;
 
 interface Facts {
   release: string;
@@ -8,10 +10,10 @@ interface Facts {
 }
 
 export function refreshed(readme: string, { release, lessons }: Facts): string {
-  return readme.replace(DOUBLETAKE_LINK, `$1${release}$2`).replace(/\d+(?= free lessons)/, String(lessons));
+  return readme.replace(DOC, `$1${release}$2`).replace(PICTURE, '$1main$2').replace(/\d+(?= free lessons)/, String(lessons));
 }
 
-export const doubletakeFiles = (readme: string): string[] => [...new Set([...readme.matchAll(DOUBLETAKE_LINK)].map(([, , path = '']) => path.slice(1)))];
+export const doubletakeFiles = (readme: string): string[] => [...new Set([...readme.matchAll(LINKED)].map(([, version, path]) => `${path}?ref=${version}`))];
 
 export const lessonsIn = (paths: string[]): number => paths.filter((path) => /^lessen\/.+\/slides\.md$/.test(path)).length;
 
@@ -32,7 +34,7 @@ async function facts(): Promise<Facts> {
 if (import.meta.main) {
   const now = await facts();
   const next = refreshed(readFileSync('README.md', 'utf8'), now);
-  for (const file of doubletakeFiles(next)) await github(`doubletake/contents/${file}?ref=${now.release}`);
+  for (const file of doubletakeFiles(next)) await github(`doubletake/contents/${file}`);
   writeFileSync('README.md', next);
   console.log(`Doubletake ${now.release}, ${now.lessons} lessons.`);
 }
