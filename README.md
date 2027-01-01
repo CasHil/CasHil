@@ -1,11 +1,15 @@
 # Casper Hildebrand
 
-Software engineer at **Tikkie Business** (ABN AMRO). I build in TypeScript, React, Java and AWS, and I train my colleagues in working with AI. I have two master's degrees from TU Delft, and I taught computer science to 500 students.
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/header-dark.svg"><img src="images/header-light.svg" alt="Software engineer who teaches" width="100%"></picture>
 
-[![cashil.dev](https://img.shields.io/badge/cashil.dev-F2B705?style=for-the-badge)](https://cashil.dev)
-[![Blog](https://img.shields.io/badge/blog-1F1D52?style=for-the-badge&logo=rss&logoColor=F2B705)](https://blog.cashil.dev)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-1F1D52?style=for-the-badge)](https://www.linkedin.com/in/casper-hildebrand/)
-[![Email](https://img.shields.io/badge/hello@cashil.dev-1F1D52?style=for-the-badge)](mailto:hello@cashil.dev)
+I work at **Tikkie Business** (ABN AMRO). I build in TypeScript, React, Java and AWS, and I train my colleagues in working with AI. I have two master's degrees from TU Delft, and I taught computer science to 500 students.
+
+<p>
+<a href="https://cashil.dev"><picture><source media="(prefers-color-scheme: dark)" srcset="images/pill-site-dark.svg"><img src="images/pill-site-light.svg" alt="cashil.dev"></picture></a>
+<a href="https://blog.cashil.dev"><picture><source media="(prefers-color-scheme: dark)" srcset="images/pill-blog-dark.svg"><img src="images/pill-blog-light.svg" alt="Blog"></picture></a>
+<a href="https://www.linkedin.com/in/casper-hildebrand/"><picture><source media="(prefers-color-scheme: dark)" srcset="images/pill-linkedin-dark.svg"><img src="images/pill-linkedin-light.svg" alt="LinkedIn"></picture></a>
+<a href="mailto:hello@cashil.dev"><picture><source media="(prefers-color-scheme: dark)" srcset="images/pill-email-dark.svg"><img src="images/pill-email-light.svg" alt="Email me"></picture></a>
+</p>
 
 ## [Doubletake](https://github.com/CasHil/doubletake)
 
