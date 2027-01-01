@@ -2,7 +2,7 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="images/header-dark.svg"><img src="images/header-light.svg" alt="Software engineer who teaches" width="100%"></picture>
 
-Software engineer at **Tikkie Business** (ABN AMRO). I build in TypeScript, React, Java and AWS, and I train my colleagues in working with AI. I have two master's degrees from TU Delft, and I taught computer science to 500 students.
+I work at **Tikkie Business** (ABN AMRO). I build in TypeScript, React, Java and AWS, and I train my colleagues in working with AI. I have two master's degrees from TU Delft, and I taught computer science to 500 students.
 
 <p>
 <a href="https://cashil.dev"><picture><source media="(prefers-color-scheme: dark)" srcset="images/pill-site-dark.svg"><img src="images/pill-site-light.svg" alt="cashil.dev"></picture></a>
